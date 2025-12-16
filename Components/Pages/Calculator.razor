@@ -1,0 +1,28 @@
+@page "/calculator"
+
+<h3>Interactive Calculator</h3>
+
+<div class="mb-3">
+    <label>Number 1:</label>
+    <input type="number" @bind="Number1" class="form-control" />
+</div>
+
+<div class="mb-3">
+    <label>Number 2:</label>
+    <input type="number" @bind="Number2" class="form-control" />
+</div>
+
+<div class="mb-3">
+    <button class="btn btn-secondary" @onclick="Add">Add (+)</button>
+    <button class="btn btn-secondary" @onclick="Subtract">Subtract (-)</button>
+    <button class="btn btn-secondary" @onclick="Multiply">Multiply (*)</button>
+    <button class="btn btn-secondary" @onclick="Divide">Divide (/)</button>
+</div>
+
+<div class="mt-4">
+    <h4>Result: @Result</h4>
+    @if (!string.IsNullOrEmpty(ErrorMessage))
+    {
+        <div class="alert alert-danger">@ErrorMessage</div>
+    }
+</div>

@@ -1,0 +1,15 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+[Dd]ebug/
+[Rr]elease/
+_ReSharper*/
+*.DotSettings
+.ionide/
+.fsharp/
+.fake/
+.paket/
+.suo
+*.userprefs

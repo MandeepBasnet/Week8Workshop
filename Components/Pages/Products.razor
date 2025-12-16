@@ -1,0 +1,23 @@
+@page "/products"
+@layout Layout.ProductLayout
+@using MauiApp2.Models
+
+<h1>Products</h1>
+
+<div class="d-flex flex-wrap gap-3">
+    @foreach (var product in products)
+    {
+        <ProductCard Product="product" />
+    }
+</div>
+
+@code {
+    private List<Product> products = new List<Product>
+    {
+        new Product { Id = 1, Name = "Laptop", Price = 999.99m, ImageUrl = "https://img.drz.lazcdn.com/static/np/p/3468aadbd391a76e512e460ec2d9f3d7.jpg_720x720q80.jpg_.webp", Likes = 10 },
+        new Product { Id = 2, Name = "Smartphone", Price = 699.99m, ImageUrl = "https://img.drz.lazcdn.com/static/np/p/61e9d8070f671dc71b880f61e77e15f6.png_720x720q80.png_.webp", Likes = 25 },
+        new Product { Id = 3, Name = "Headphones", Price = 199.99m, ImageUrl = "https://img.drz.lazcdn.com/static/np/p/4b407aae4592e9202d2068f889088fe3.jpg_720x720q80.jpg_.webp", Likes = 15 },
+        new Product { Id = 4, Name = "Smartwatch", Price = 249.99m, ImageUrl = "https://img.drz.lazcdn.com/static/np/p/3f6ad7ed36637c54a57bc1e6d4ad7331.jpg_720x720q80.jpg_.webp", Likes = 8 },
+        new Product { Id = 5, Name = "Tablet", Price = 399.99m, ImageUrl = "https://img.drz.lazcdn.com/static/np/p/4d874ea6bc6a2412c5a14e2f025751b6.jpg_720x720q80.jpg_.webp", Likes = 12 }
+    };
+}
